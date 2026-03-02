@@ -50,7 +50,7 @@ A aplicação permite realizar todas as operações básicas de um CRUD (Create,
 .
 ├── main.py
 ├── requirements.txt
-├── .env.example
+├── .env.example ( arquivo não é possivel enviar para o github)
 ├── README.md
 └── images/
     ├── tela_app.png
