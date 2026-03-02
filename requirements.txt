@@ -1,0 +1,6 @@
+streamlit 
+azure-storage-blob 
+pymssql
+pandas
+dotenv
+
